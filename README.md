@@ -14,7 +14,7 @@ A pump-track lap timer: an infrared barrier times every lap, a giant 4-digit 7-s
 
 ## 📚 Contents
 
-- [Purpose](#purpose)
+- [Project Description](#project-description)
 - [How it works](#operation)
 - [Technology and engineering decisions](#technology)
 - [Project structure](#structure)
@@ -25,7 +25,7 @@ A pump-track lap timer: an infrared barrier times every lap, a giant 4-digit 7-s
 - [Authors and contributions](#authors)
 - [Future work](#future)
 
-<a id="purpose"></a>
+<a id="project-description"></a>
 ## 🎯 Project Description
 
 This is one of my early projects. I built it for an indoor wooden pump track used by MTB riders. Riders wanted to know their lap times and whether they were getting faster. The timer gives instant feedback on a sign big enough to read while riding. A laptop next to the track keeps a personal history for every rider and a track record to beat.
